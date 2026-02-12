@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+scripts/__pycache__/
+tests/__pycache__/
+scripts/config.env
+.env
